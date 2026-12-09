@@ -18,7 +18,7 @@ streamlit run app.py
 ```
 
 ## Live Demo
-Add your Streamlit link here after deploying.
+https://kdurabbq5ppjndkaerewmc.streamlit.app/
 
 ## Author
 Jayanthi Kodela
